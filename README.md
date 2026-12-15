@@ -1,7 +1,7 @@
 # Muzammil Ali Naqi: physics portfolio
 
 Personal site with my project code and telescope observations.
-Live at **https://muzammil-ali-naqi.github.io/Muzammil-Ali-Naqi/**
+Live at **[muzammil-ali-naqi.github.io](https://muzammil-ali-naqi.github.io)**
 
 ## What's in here
 
